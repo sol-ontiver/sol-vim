@@ -3,3 +3,6 @@
 -- Add any additional options here
 
 vim.g.autoformat = true
+
+vim.opt.relativenumber = false
+vim.opt.number = true
